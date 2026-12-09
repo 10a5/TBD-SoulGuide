@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"cursor_blink"
+activation_mode = 1
+display_name = "Cursor Blink"
+category = &"movement"
+energy_cost = 3
+description = "Choose a ground point with a second click; collision limits the teleport."

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"shield"
+display_name = "Generate Shield"
+category = &"defense"
+energy_cost = 2
+shield_points = 10
+shield_decay_interval_s = 0.2
+shield_decay_points = 1
+description = "Grants stacking shield that decays over time."

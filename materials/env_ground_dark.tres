@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_toon.gdshader" id="1_shader"]
+
+[resource]
+shader = ExtResource("1_shader")
+shader_parameter/base_color = Color(0.2902, 0.2314, 0.2118, 1.0)
+shader_parameter/rim_strength = 0.0
+shader_parameter/wobble_amount = 0.0
+shader_parameter/wobble_frequency = 1.0
+shader_parameter/grain_strength = 0.03
+shader_parameter/variation_color = Color(0.2471, 0.1961, 0.1804, 1.0)
+shader_parameter/variation_strength = 0.6
+shader_parameter/variation_scale = 0.3

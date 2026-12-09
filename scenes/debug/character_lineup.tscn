@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="Environment" path="res://environments/paper_theatre_environment.tres" id="1_paper_theatre_environment"]
+[ext_resource type="Material" path="res://materials/env_stone_floor.tres" id="2_env_stone_floor"]
+[ext_resource type="PackedScene" path="res://scenes/characters/soul_guide_rigged.tscn" id="3_soul_guide_model"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(20, 1, 12)
+
+[node name="CharacterLineup" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_paper_theatre_environment")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-54, -59, 0)
+light_color = Color(0.94, 0.87, 0.75, 1)
+light_energy = 1.1
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_blur = 1.5
+directional_shadow_max_distance = 45
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.5, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("2_env_stone_floor")
+
+[node name="Facing0" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(-3.33, 0, 0)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Facing45" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(-2.38, 0, 0)
+rotation_degrees = Vector3(0, 135, 0)
+
+[node name="Facing90" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(-1.43, 0, 0)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="Facing135" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(-0.48, 0, 0)
+rotation_degrees = Vector3(0, 45, 0)
+
+[node name="Facing180" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(0.47, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Facing225" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(1.42, 0, 0)
+rotation_degrees = Vector3(0, -45, 0)
+
+[node name="Facing270" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(2.37, 0, 0)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="Facing315" parent="." instance=ExtResource("3_soul_guide_model")]
+position = Vector3(3.32, 0, 0)
+rotation_degrees = Vector3(0, -135, 0)
+
+[node name="CameraPivot" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+position = Vector3(0, 15.32, 12.86)
+rotation_degrees = Vector3(-50, 0, 0)
+projection = 1
+current = true
+size = 4.4
+near = 0.5
+far = 60

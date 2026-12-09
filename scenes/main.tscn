@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/ferry_shrine_courtyard.tscn" id="1_level"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/camera/camera_rig.tscn" id="3_camera"]
+[ext_resource type="Shader" path="res://shaders/paper_overlay.gdshader" id="4_overlay"]
+[ext_resource type="PackedScene" path="res://scenes/ui/card_runtime.tscn" id="5_cards"]
+[ext_resource type="Script" path="res://scripts/actions/card_action_router.gd" id="6_action_router"]
+[ext_resource type="Script" path="res://scripts/enemies/enemy_encounter.gd" id="7_enemy_encounter"]
+
+[sub_resource type="ShaderMaterial" id="Material_overlay"]
+shader = ExtResource("4_overlay")
+
+[node name="Main" type="Node3D"]
+
+[node name="Level" parent="." instance=ExtResource("1_level")]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector3(-6, 0, 1.2)
+
+[node name="CameraRig" parent="." node_paths=PackedStringArray("target") instance=ExtResource("3_camera")]
+target = NodePath("../Player")
+
+[node name="Cards" parent="." instance=ExtResource("5_cards")]
+
+[node name="CardActionRouter" type="Node" parent="."]
+script = ExtResource("6_action_router")
+player_path = NodePath("../Player")
+card_runtime_path = NodePath("../Cards")
+
+[node name="EnemyEncounter" type="Node3D" parent="."]
+script = ExtResource("7_enemy_encounter")
+player_path = NodePath("../Player")
+card_runtime_path = NodePath("../Cards")
+
+[node name="PaperOverlay" type="CanvasLayer" parent="."]
+
+[node name="Fibre" type="ColorRect" parent="PaperOverlay"]
+material = SubResource("Material_overlay")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

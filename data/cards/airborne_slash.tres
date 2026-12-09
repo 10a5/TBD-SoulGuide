@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"airborne_slash"
+display_name = "Aerial Slash"
+category = &"hybrid"
+energy_cost = 4
+damage = 20
+duration_s = 0.18
+horizontal_speed_mps = 7.0
+vertical_speed_mps = 8.2
+description = "Jumps forward into an attack and can lead into Dive Slash."

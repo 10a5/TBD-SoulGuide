@@ -1,0 +1,640 @@
+[gd_scene format=3]
+
+[ext_resource type="Environment" path="res://environments/paper_theatre_environment.tres" id="1_paper_theatre_environment"]
+[ext_resource type="Material" path="res://materials/env_ground_dark.tres" id="2_env_ground_dark"]
+[ext_resource type="Material" path="res://materials/env_stone_floor.tres" id="3_env_stone_floor"]
+[ext_resource type="Material" path="res://materials/env_stone_flat.tres" id="4_env_stone_flat"]
+[ext_resource type="PackedScene" path="res://scenes/props/wall_segment.tscn" id="5_wall_segment"]
+[ext_resource type="PackedScene" path="res://scenes/props/gateway.tscn" id="6_gateway"]
+[ext_resource type="PackedScene" path="res://scenes/props/low_parapet.tscn" id="7_low_parapet"]
+[ext_resource type="PackedScene" path="res://scenes/props/shrine.tscn" id="8_shrine"]
+[ext_resource type="PackedScene" path="res://scenes/props/stone_lantern.tscn" id="9_stone_lantern"]
+[ext_resource type="PackedScene" path="res://scenes/props/paper_lantern_post.tscn" id="10_paper_lantern_post"]
+[ext_resource type="PackedScene" path="res://scenes/props/talisman_stall.tscn" id="11_talisman_stall"]
+[ext_resource type="PackedScene" path="res://scenes/props/hanging_banner.tscn" id="12_hanging_banner"]
+[ext_resource type="PackedScene" path="res://scenes/props/porcelain_jar.tscn" id="13_porcelain_jar"]
+[ext_resource type="Material" path="res://materials/env_stone.tres" id="14_env_stone"]
+[ext_resource type="Material" path="res://materials/env_water.tres" id="15_env_water"]
+[ext_resource type="Material" path="res://materials/env_timber.tres" id="16_env_timber"]
+[ext_resource type="PackedScene" path="res://scenes/props/ferry_boat.tscn" id="17_ferry_boat"]
+[ext_resource type="Material" path="res://materials/env_distant.tres" id="18_env_distant"]
+[ext_resource type="Material" path="res://materials/env_mist_celadon.tres" id="19_env_mist_celadon"]
+[ext_resource type="Material" path="res://materials/env_mist_violet.tres" id="20_env_mist_violet"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(26, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(19.6, 1, 14.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3"]
+size = Vector3(26, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(1.05, 0.04, 0.85)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5"]
+size = Vector3(0.8, 0.04, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6"]
+size = Vector3(0.4, 3, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7"]
+size = Vector3(2.4, 3, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8"]
+size = Vector3(0.4, 3, 8.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_9"]
+size = Vector3(0.4, 3, 3.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10"]
+size = Vector3(5, 3, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_11"]
+size = Vector3(0.3, 3, 2.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_12"]
+size = Vector3(0.45, 0.16, 20)
+subdivide_depth = 10
+
+[sub_resource type="BoxMesh" id="BoxMesh_13"]
+size = Vector3(0.5, 1.3, 20)
+subdivide_depth = 10
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_14"]
+size = Vector2(24, 40)
+
+[sub_resource type="BoxMesh" id="BoxMesh_15"]
+size = Vector3(4.9, 0.16, 2)
+subdivide_width = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_16"]
+size = Vector3(4.9, 0.16, 2)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_17"]
+top_radius = 0.09
+bottom_radius = 0.1
+height = 0.9
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_18"]
+size = Vector3(60, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_19"]
+size = Vector3(20, 1, 40)
+
+[sub_resource type="BoxMesh" id="BoxMesh_20"]
+size = Vector3(5, 1, 3)
+
+[sub_resource type="PrismMesh" id="PrismMesh_21"]
+size = Vector3(3.6, 0.8, 5.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_22"]
+size = Vector3(6, 1.4, 3)
+
+[sub_resource type="PrismMesh" id="PrismMesh_23"]
+size = Vector3(3.6, 0.8, 6.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_24"]
+size = Vector3(4.5, 0.9, 3)
+
+[sub_resource type="PrismMesh" id="PrismMesh_25"]
+size = Vector3(3.6, 0.8, 5.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26"]
+size = Vector3(5, 1.2, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_27"]
+size = Vector3(6, 1, 40)
+
+[sub_resource type="PrismMesh" id="PrismMesh_28"]
+size = Vector3(3, 1.2, 4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_29"]
+size = Vector2(9, 6)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_30"]
+size = Vector2(10, 7)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_31"]
+size = Vector2(7, 4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_32"]
+size = Vector2(16, 6)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_33"]
+size = Vector2(6, 7)
+
+[node name="FerryShrineCourtyard" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_paper_theatre_environment")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-54, -59, 0)
+light_color = Color(0.94, 0.87, 0.75, 1)
+light_energy = 1.1
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_blur = 1.5
+directional_shadow_max_distance = 45
+
+[node name="Ground" type="Node3D" parent="."]
+
+[node name="OuterGround" type="MeshInstance3D" parent="Ground"]
+position = Vector3(-5, -0.52, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("2_env_ground_dark")
+
+[node name="CourtyardFloor" type="MeshInstance3D" parent="Ground"]
+position = Vector3(-1.6, -0.5, 0.05)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("3_env_stone_floor")
+
+[node name="FloorCollider" type="StaticBody3D" parent="Ground"]
+position = Vector3(-5, -0.5, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Ground/FloorCollider"]
+shape = SubResource("BoxShape3D_3")
+
+[node name="PathSlabs" type="Node3D" parent="Ground"]
+
+[node name="Slab0" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-10.4282, 0.02, -0.0559)
+rotation_degrees = Vector3(0, 1.5093, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab1" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-9.2684, 0.02, 0.0057)
+rotation_degrees = Vector3(0, -1.3431, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab2" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-8.0707, 0.02, 0.0012)
+rotation_degrees = Vector3(0, -4.625, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab3" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-6.8106, 0.02, -0.0688)
+rotation_degrees = Vector3(0, -4.0929, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab4" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-5.6121, 0.02, 0.0523)
+rotation_degrees = Vector3(0, -3.762, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab5" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-4.4443, 0.02, 0.0204)
+rotation_degrees = Vector3(0, 4.4771, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab6" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-3.1877, 0.02, -0.0165)
+rotation_degrees = Vector3(0, 4.7626, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab7" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-2.0725, 0.02, 0.0574)
+rotation_degrees = Vector3(0, -2.1039, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab8" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-1.5569, 0.02, -1.2612)
+rotation_degrees = Vector3(0, -1.9152, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab9" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-1.4494, 0.02, -2.4511)
+rotation_degrees = Vector3(0, 0.816, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab10" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-1.4778, 0.02, -3.6204)
+rotation_degrees = Vector3(0, 0.4774, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab11" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(-1.57, 0.02, -4.8705)
+rotation_degrees = Vector3(0, -2.9404, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab12" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(0.6289, 0.02, 0.9884)
+rotation_degrees = Vector3(0, -1.8585, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab13" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(2.2137, 0.02, 1.5925)
+rotation_degrees = Vector3(0, -2.0023, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab14" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(3.9471, 0.02, 1.9318)
+rotation_degrees = Vector3(0, -2.559, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab15" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(5.5119, 0.02, 2.304)
+rotation_degrees = Vector3(0, 3.7514, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Slab16" type="MeshInstance3D" parent="Ground/PathSlabs"]
+position = Vector3(7.1367, 0.02, 2.4661)
+rotation_degrees = Vector3(0, 4.8017, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("4_env_stone_flat")
+cast_shadow = 0
+
+[node name="Walls" type="Node3D" parent="."]
+
+[node name="North0" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-9, 0, -7.2)
+scale = Vector3(1, 1, 1)
+
+[node name="North1" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-5.75, 0, -7.2)
+scale = Vector3(0.625, 1, 1)
+
+[node name="North2" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(3.5, 0, -7.2)
+scale = Vector3(1, 1, 1)
+
+[node name="North3" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(6.75, 0, -7.2)
+scale = Vector3(0.625, 1, 1)
+
+[node name="West0" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-11.2, 0, -5.4)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="West1" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-11.2, 0, -2.5)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.45, 1, 1)
+
+[node name="West2" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-11.2, 0, 2.5)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(0.45, 1, 1)
+
+[node name="West3" parent="Walls" instance=ExtResource("5_wall_segment")]
+position = Vector3(-11.2, 0, 5.4)
+rotation_degrees = Vector3(0, 90, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Gateway" parent="Walls" instance=ExtResource("6_gateway")]
+position = Vector3(-11.2, 0, 0)
+rotation_degrees = Vector3(0, 90, 0)
+
+[node name="South0" parent="Walls" instance=ExtResource("7_low_parapet")]
+position = Vector3(-9, 0, 7.3)
+scale = Vector3(1, 1, 1)
+
+[node name="South1" parent="Walls" instance=ExtResource("7_low_parapet")]
+position = Vector3(-5, 0, 7.3)
+scale = Vector3(1, 1, 1)
+
+[node name="South2" parent="Walls" instance=ExtResource("7_low_parapet")]
+position = Vector3(-1, 0, 7.3)
+scale = Vector3(1, 1, 1)
+
+[node name="South3" parent="Walls" instance=ExtResource("7_low_parapet")]
+position = Vector3(3, 0, 7.3)
+scale = Vector3(1, 1, 1)
+
+[node name="South4" parent="Walls" instance=ExtResource("7_low_parapet")]
+position = Vector3(6.5, 0, 7.3)
+scale = Vector3(0.75, 1, 1)
+
+[node name="Bounds" type="Node3D" parent="."]
+
+[node name="BeyondGate" type="StaticBody3D" parent="Bounds"]
+position = Vector3(-13.6, 1.5, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/BeyondGate"]
+shape = SubResource("BoxShape3D_6")
+
+[node name="GateSideN" type="StaticBody3D" parent="Bounds"]
+position = Vector3(-12.4, 1.5, -1.9)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/GateSideN"]
+shape = SubResource("BoxShape3D_7")
+
+[node name="GateSideS" type="StaticBody3D" parent="Bounds"]
+position = Vector3(-12.4, 1.5, 1.9)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/GateSideS"]
+shape = SubResource("BoxShape3D_7")
+
+[node name="RiverN" type="StaticBody3D" parent="Bounds"]
+position = Vector3(8.3, 1.5, -2.85)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/RiverN"]
+shape = SubResource("BoxShape3D_8")
+
+[node name="RiverS" type="StaticBody3D" parent="Bounds"]
+position = Vector3(8.3, 1.5, 5.35)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/RiverS"]
+shape = SubResource("BoxShape3D_9")
+
+[node name="PierN" type="StaticBody3D" parent="Bounds"]
+position = Vector3(10.6, 1.5, 1.35)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/PierN"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="PierS" type="StaticBody3D" parent="Bounds"]
+position = Vector3(10.6, 1.5, 3.65)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/PierS"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="PierEnd" type="StaticBody3D" parent="Bounds"]
+position = Vector3(13.2, 1.5, 2.5)
+
+[node name="Shape" type="CollisionShape3D" parent="Bounds/PierEnd"]
+shape = SubResource("BoxShape3D_11")
+
+[node name="Props" type="Node3D" parent="."]
+
+[node name="Shrine" parent="Props" instance=ExtResource("8_shrine")]
+position = Vector3(-1.5, 0, -6)
+
+[node name="StoneLanternW" parent="Props" instance=ExtResource("9_stone_lantern")]
+position = Vector3(-4.9, 0, -4.7)
+
+[node name="StoneLanternE" parent="Props" instance=ExtResource("9_stone_lantern")]
+position = Vector3(1.9, 0, -4.7)
+
+[node name="LanternPost0" parent="Props" instance=ExtResource("10_paper_lantern_post")]
+position = Vector3(-8.6, 0, -4.6)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="LanternPost1" parent="Props" instance=ExtResource("10_paper_lantern_post")]
+position = Vector3(5.6, 0, -4.6)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="LanternPost2" parent="Props" instance=ExtResource("10_paper_lantern_post")]
+position = Vector3(-8.6, 0, 4.9)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="LanternPost3" parent="Props" instance=ExtResource("10_paper_lantern_post")]
+position = Vector3(5.8, 0, 5.2)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="TalismanStall" parent="Props" instance=ExtResource("11_talisman_stall")]
+position = Vector3(-7.6, 0, -5.9)
+
+[node name="BannerN" parent="Props" instance=ExtResource("12_hanging_banner")]
+position = Vector3(-10.3, 0, -2.4)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="BannerS" parent="Props" instance=ExtResource("12_hanging_banner")]
+position = Vector3(-10.3, 0, 2.4)
+rotation_degrees = Vector3(0, -90, 0)
+
+[node name="Jar0" parent="Props" instance=ExtResource("13_porcelain_jar")]
+position = Vector3(6.7, 0, -5.9)
+scale = Vector3(1, 1, 1)
+
+[node name="Jar1" parent="Props" instance=ExtResource("13_porcelain_jar")]
+position = Vector3(7.35, 0, -6.3)
+scale = Vector3(0.75, 0.75, 0.75)
+
+[node name="Jar2" parent="Props" instance=ExtResource("13_porcelain_jar")]
+position = Vector3(7.4, 0, -5.4)
+scale = Vector3(0.6, 0.6, 0.6)
+
+[node name="Jar3" parent="Props" instance=ExtResource("13_porcelain_jar")]
+position = Vector3(-10.2, 0, 5.9)
+scale = Vector3(0.85, 0.85, 0.85)
+
+[node name="River" type="Node3D" parent="."]
+
+[node name="Curb" type="MeshInstance3D" parent="River"]
+position = Vector3(8.2, 0.04, 0)
+mesh = SubResource("BoxMesh_12")
+material_override = ExtResource("14_env_stone")
+
+[node name="BankFace" type="MeshInstance3D" parent="River"]
+position = Vector3(8.3, -0.65, 0)
+mesh = SubResource("BoxMesh_13")
+material_override = ExtResource("14_env_stone")
+
+[node name="Water" type="MeshInstance3D" parent="River"]
+position = Vector3(20, -0.6, 0)
+mesh = SubResource("PlaneMesh_14")
+material_override = ExtResource("15_env_water")
+cast_shadow = 0
+
+[node name="PierDeck" type="MeshInstance3D" parent="River"]
+position = Vector3(10.65, -0.08, 2.5)
+mesh = SubResource("BoxMesh_15")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierCollider" type="StaticBody3D" parent="River"]
+position = Vector3(10.65, -0.08, 2.5)
+
+[node name="Shape" type="CollisionShape3D" parent="River/PierCollider"]
+shape = SubResource("BoxShape3D_16")
+
+[node name="PierPost0" type="MeshInstance3D" parent="River"]
+position = Vector3(8.6, -0.25, 1.55)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierPost1" type="MeshInstance3D" parent="River"]
+position = Vector3(8.6, -0.25, 3.45)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierPost2" type="MeshInstance3D" parent="River"]
+position = Vector3(10.7, -0.25, 1.55)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierPost3" type="MeshInstance3D" parent="River"]
+position = Vector3(10.7, -0.25, 3.45)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierPost4" type="MeshInstance3D" parent="River"]
+position = Vector3(12.9, -0.25, 1.55)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierPost5" type="MeshInstance3D" parent="River"]
+position = Vector3(12.9, -0.25, 3.45)
+mesh = SubResource("CylinderMesh_17")
+material_override = ExtResource("16_env_timber")
+
+[node name="PierLantern" parent="River" instance=ExtResource("10_paper_lantern_post")]
+position = Vector3(12.75, 0, 1.75)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="Ferry" parent="River" instance=ExtResource("17_ferry_boat")]
+position = Vector3(11.2, -0.62, 4.5)
+rotation_degrees = Vector3(0, 95, 0)
+
+[node name="Distance" type="Node3D" parent="."]
+
+[node name="LowGround" type="MeshInstance3D" parent="Distance"]
+position = Vector3(0, -2.1, -18)
+mesh = SubResource("BoxMesh_18")
+material_override = ExtResource("2_env_ground_dark")
+cast_shadow = 0
+
+[node name="LowGroundEast" type="MeshInstance3D" parent="Distance"]
+position = Vector3(-24, -2.1, 0)
+mesh = SubResource("BoxMesh_19")
+material_override = ExtResource("2_env_ground_dark")
+cast_shadow = 0
+
+[node name="House0" type="Node3D" parent="Distance"]
+position = Vector3(-12, -1.6, -14.5)
+
+[node name="Mass" type="MeshInstance3D" parent="Distance/House0"]
+position = Vector3(0, 0.5, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="Roof" type="MeshInstance3D" parent="Distance/House0"]
+position = Vector3(0, 1.4, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("PrismMesh_21")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="House1" type="Node3D" parent="Distance"]
+position = Vector3(-5, -1.6, -16)
+
+[node name="Mass" type="MeshInstance3D" parent="Distance/House1"]
+position = Vector3(0, 0.7, 0)
+mesh = SubResource("BoxMesh_22")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="Roof" type="MeshInstance3D" parent="Distance/House1"]
+position = Vector3(0, 1.8, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("PrismMesh_23")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="House2" type="Node3D" parent="Distance"]
+position = Vector3(3, -1.6, -14.8)
+
+[node name="Mass" type="MeshInstance3D" parent="Distance/House2"]
+position = Vector3(0, 0.45, 0)
+mesh = SubResource("BoxMesh_24")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="Roof" type="MeshInstance3D" parent="Distance/House2"]
+position = Vector3(0, 1.3, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("PrismMesh_25")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="House3" type="Node3D" parent="Distance"]
+position = Vector3(9, -1.6, -16.5)
+
+[node name="Mass" type="MeshInstance3D" parent="Distance/House3"]
+position = Vector3(0, 0.6, 0)
+mesh = SubResource("BoxMesh_26")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="Roof" type="MeshInstance3D" parent="Distance/House3"]
+position = Vector3(0, 1.6, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("PrismMesh_21")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="FarShore" type="MeshInstance3D" parent="Distance"]
+position = Vector3(27, -1.1, 0)
+mesh = SubResource("BoxMesh_27")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="FarShoreHouse" type="MeshInstance3D" parent="Distance"]
+position = Vector3(26, -0.2, -6)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("PrismMesh_28")
+material_override = ExtResource("18_env_distant")
+cast_shadow = 0
+
+[node name="Mist" type="Node3D" parent="."]
+
+[node name="Card0" type="MeshInstance3D" parent="Mist"]
+position = Vector3(12.5, -0.35, -4.5)
+mesh = SubResource("PlaneMesh_29")
+material_override = ExtResource("19_env_mist_celadon")
+cast_shadow = 0
+
+[node name="Card1" type="MeshInstance3D" parent="Mist"]
+position = Vector3(18, -0.3, 4.5)
+mesh = SubResource("PlaneMesh_30")
+material_override = ExtResource("19_env_mist_celadon")
+cast_shadow = 0
+
+[node name="Card2" type="MeshInstance3D" parent="Mist"]
+position = Vector3(12, -0.3, 8.5)
+mesh = SubResource("PlaneMesh_31")
+material_override = ExtResource("20_env_mist_violet")
+cast_shadow = 0
+
+[node name="Card3" type="MeshInstance3D" parent="Mist"]
+position = Vector3(-4, -0.6, -12.5)
+mesh = SubResource("PlaneMesh_32")
+material_override = ExtResource("20_env_mist_violet")
+cast_shadow = 0
+
+[node name="Card4" type="MeshInstance3D" parent="Mist"]
+position = Vector3(-15.5, 0.25, 0.5)
+mesh = SubResource("PlaneMesh_33")
+material_override = ExtResource("20_env_mist_violet")
+cast_shadow = 0
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+position = Vector3(-6, 0, 1.2)

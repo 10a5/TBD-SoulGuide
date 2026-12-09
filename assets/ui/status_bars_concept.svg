@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="paper-fibres" width="42" height="30" patternUnits="userSpaceOnUse">
+      <path d="M5 8h9 M27 21h8 M17 27h4" stroke="#81717a" stroke-width="0.7" opacity="0.18"/>
+      <circle cx="36" cy="6" r="0.8" fill="#332723" opacity="0.16"/>
+      <path d="M4 24l3-1" stroke="#c85e46" stroke-width="0.6" opacity="0.13"/>
+    </pattern>
+    <linearGradient id="health-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#df8b6b"/>
+      <stop offset="0.42" stop-color="#cf6b51"/>
+      <stop offset="1" stop-color="#b84d3e"/>
+    </linearGradient>
+    <linearGradient id="shield-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7c2ad"/>
+      <stop offset="0.48" stop-color="#91a391"/>
+      <stop offset="1" stop-color="#71877e"/>
+    </linearGradient>
+    <linearGradient id="energy-fill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c98749"/>
+      <stop offset="0.32" stop-color="#df9e57"/>
+      <stop offset="0.78" stop-color="#eab36c"/>
+      <stop offset="1" stop-color="#f2cd8b"/>
+    </linearGradient>
+    <linearGradient id="lantern-paper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c9aa"/>
+      <stop offset="0.18" stop-color="#eee0c5"/>
+      <stop offset="0.52" stop-color="#e5d4b4"/>
+      <stop offset="0.82" stop-color="#f0e2c8"/>
+      <stop offset="1" stop-color="#cdbb9b"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5aa61"/>
+      <stop offset="0.5" stop-color="#b97746"/>
+      <stop offset="1" stop-color="#805842"/>
+    </linearGradient>
+    <clipPath id="lantern-chamber-clip">
+      <path d="M1504 327 Q1511 319 1523 318 H1544 Q1557 320 1564 328 L1563 639 Q1555 650 1539 652 Q1521 650 1504 639Z"/>
+    </clipPath>
+    <clipPath id="mini-chamber-clip">
+      <path d="M-22 117 Q-18 112 0 111 Q18 112 22 117 L21 278 Q0 286 -21 278Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sparse paper-stage framing and distant river mist leave the play field open. -->
+  <g id="stage-ornament" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 15 H225 Q239 15 239 29 V339" stroke="#332723" stroke-width="3" opacity="0.20"/>
+    <path d="M23 20 H219 Q232 20 232 34 V331" stroke="#e8ddc7" stroke-width="1.4" opacity="0.30"/>
+    <path d="M34 17l8 9 8-9 M75 16l6 7 7-7 M121 16l6 8 7-8" stroke="#81717a" stroke-width="1.2" opacity="0.28"/>
+    <path d="M278 25 Q430 18 578 25 M1018 23 Q1174 17 1310 24" stroke="#e8ddc7" stroke-width="1.2" opacity="0.14"/>
+    <path d="M0 354 Q47 327 95 342 T192 338 M0 372 Q53 352 112 362 T206 357" stroke="#81717a" stroke-width="2" opacity="0.11"/>
+    <path d="M1339 258 Q1401 241 1454 259 T1600 250 M1372 280 Q1436 264 1494 281 T1600 273" stroke="#82958a" stroke-width="2" opacity="0.15"/>
+    <path d="M1378 321 Q1408 293 1438 321 V352 H1378Z M1384 319 Q1408 299 1432 319" stroke="#332723" stroke-width="2" opacity="0.13"/>
+    <path d="M1392 352v-20h10v20 M1414 352v-20h10v20" stroke="#332723" stroke-width="1.4" opacity="0.12"/>
+    <path d="M15 541 Q69 526 128 541 T242 537 M1370 746 Q1446 728 1510 745 T1600 739" stroke="#81717a" stroke-width="2.2" opacity="0.12"/>
+    <path d="M52 479q7-10 14 0t14 0 M1308 405q6-9 12 0t12 0 M1440 803q6-8 12 0t12 0" stroke="#e8ddc7" stroke-width="1.6" opacity="0.20"/>
+  </g>
+
+  <!-- A fine cinnabar thread ties the paired status lanterns to the stage edge. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 45 Q18 82 25 118 Q31 143 24 172 Q19 200 27 231 L22 309" stroke="#c85e46" stroke-width="1.5" opacity="0.62"/>
+    <path d="M22 309 Q32 299 41 309 Q32 319 22 309Z" fill="#c85e46" stroke="#332723" stroke-width="0.8"/>
+    <path d="M26 318l-3 12 M31 318l2 11" stroke="#c85e46" stroke-width="1" opacity="0.55"/>
+  </g>
+
+  <!-- Short, slim health and shield lanterns share the larger energy lantern's construction. -->
+  <g id="health-lantern" transform="translate(79 0)">
+    <path d="M0 0v47" stroke="#332723" stroke-width="2" opacity="0.50"/>
+    <path d="M-5 42q5-8 10 0l-5 8Z" fill="url(#copper)" stroke="#332723" stroke-width="1.3"/>
+    <path d="M-32 67 Q-29 58 -20 55 Q0 49 19 55 Q29 58 33 68 L28 78 Q0 83 -29 77Z" fill="url(#copper)" stroke="#332723" stroke-width="2"/>
+    <path d="M-27 68 Q0 73 29 67 M-24 75 Q0 80 25 74" fill="none" stroke="#f0c27c" stroke-width="1.1" opacity="0.76"/>
+    <path d="M-34 80 Q-22 74 -12 77 Q0 80 11 77 Q23 74 34 81 L37 96 L34 284 Q19 298 0 300 Q-20 298 -35 284 L-38 97Z" fill="#332723" opacity="0.24" transform="translate(1 3)"/>
+    <path d="M-34 77 Q-22 71 -12 74 Q0 77 11 74 Q23 71 34 78 L37 93 L34 281 Q19 295 0 297 Q-20 295 -35 281 L-38 94Z" fill="url(#lantern-paper)" stroke="#332723" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M-30 83 Q-19 78 -11 80 Q0 83 11 80 Q22 78 30 83 L33 96 L30 277 Q18 289 0 291 Q-18 289 -31 277 L-34 96Z" fill="url(#paper-fibres)" opacity="0.72"/>
+    <path d="M-33 94 Q0 101 34 93 M-33 279 Q0 290 33 278" fill="none" stroke="#332723" stroke-width="1.6" opacity="0.76"/>
+    <path d="M-27 99 Q-24 188 -28 273 M-20 101 Q-18 188 -21 280 M20 101 Q18 188 21 280 M27 99 Q24 188 28 273" fill="none" stroke="#8f755b" stroke-width="1.1" opacity="0.58"/>
+    <path d="M-12 91 Q0 86 12 91 L12 108 Q0 114 -12 108Z" fill="#c85e46" stroke="#332723" stroke-width="1.4"/>
+    <path d="M-3 94h6v5h5v5H3v5h-6v-5h-5v-5h5Z" fill="#e8ddc7"/>
+    <path d="M-23 114 Q-18 109 0 108 Q18 109 23 114 L22 277 Q0 285 -21 277Z" fill="#332723" opacity="0.20" stroke="#332723" stroke-width="1.2"/>
+    <g clip-path="url(#mini-chamber-clip)">
+      <path d="M-18 119H18V132H-18Z M-18 135H18V148H-18Z M-18 151H18V164H-18Z" fill="#81717a" opacity="0.34"/>
+      <path d="M-18 167H18V180H-18Z M-18 183H18V196H-18Z M-18 199H18V212H-18Z M-18 215H18V228H-18Z M-18 231H18V244H-18Z M-18 247H18V260H-18Z M-18 263H18V276H-18Z" fill="#81717a" opacity="0.28"/>
+      <path d="M-18 133H18 M-18 149H18 M-18 165H18 M-18 181H18 M-18 197H18 M-18 213H18 M-18 229H18 M-18 245H18 M-18 261H18 M-18 277H18" stroke="#332723" stroke-width="1" opacity="0.50"/>
+    </g>
+    <path d="M-30 282 Q0 293 30 282 L35 296 Q31 307 20 309 H-20 Q-31 306 -35 296Z" fill="url(#copper)" stroke="#332723" stroke-width="1.9"/>
+    <path d="M-27 287Q0 296 28 287 M-18 298h36" fill="none" stroke="#f0c27c" stroke-width="0.9" opacity="0.72"/>
+    <path d="M0 308v14 M-5 310q-5 6-2 14 M5 310q5 6 2 14" fill="none" stroke="#332723" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-4 311q4 4 8 0" fill="none" stroke="#c85e46" stroke-width="1.4"/>
+  </g>
+
+  <g id="shield-lantern" transform="translate(174 0)">
+    <path d="M0 0v47" stroke="#332723" stroke-width="2" opacity="0.50"/>
+    <path d="M-5 42q5-8 10 0l-5 8Z" fill="url(#copper)" stroke="#332723" stroke-width="1.3"/>
+    <path d="M-32 67 Q-29 58 -20 55 Q0 49 19 55 Q29 58 33 68 L28 78 Q0 83 -29 77Z" fill="url(#copper)" stroke="#332723" stroke-width="2"/>
+    <path d="M-27 68 Q0 73 29 67 M-24 75 Q0 80 25 74" fill="none" stroke="#f0c27c" stroke-width="1.1" opacity="0.76"/>
+    <path d="M-34 80 Q-22 74 -12 77 Q0 80 11 77 Q23 74 34 81 L37 96 L34 284 Q19 298 0 300 Q-20 298 -35 284 L-38 97Z" fill="#332723" opacity="0.24" transform="translate(1 3)"/>
+    <path d="M-34 77 Q-22 71 -12 74 Q0 77 11 74 Q23 71 34 78 L37 93 L34 281 Q19 295 0 297 Q-20 295 -35 281 L-38 94Z" fill="url(#lantern-paper)" stroke="#332723" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M-30 83 Q-19 78 -11 80 Q0 83 11 80 Q22 78 30 83 L33 96 L30 277 Q18 289 0 291 Q-18 289 -31 277 L-34 96Z" fill="url(#paper-fibres)" opacity="0.72"/>
+    <path d="M-33 94 Q0 101 34 93 M-33 279 Q0 290 33 278" fill="none" stroke="#332723" stroke-width="1.6" opacity="0.76"/>
+    <path d="M-27 99 Q-24 188 -28 273 M-20 101 Q-18 188 -21 280 M20 101 Q18 188 21 280 M27 99 Q24 188 28 273" fill="none" stroke="#8f755b" stroke-width="1.1" opacity="0.58"/>
+    <path d="M-13 91 L0 86 L13 91 L11 104 Q7 112 0 115 Q-8 111 -12 104Z" fill="#82958a" stroke="#332723" stroke-width="1.4"/>
+    <path d="M-7 100l5 5 9-10" fill="none" stroke="#e8ddc7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-23 114 Q-18 109 0 108 Q18 109 23 114 L22 277 Q0 285 -21 277Z" fill="#332723" opacity="0.20" stroke="#332723" stroke-width="1.2"/>
+    <g clip-path="url(#mini-chamber-clip)">
+      <path d="M-18 119H18V132H-18Z M-18 135H18V148H-18Z M-18 151H18V164H-18Z M-18 167H18V180H-18Z M-18 183H18V196H-18Z M-18 199H18V212H-18Z M-18 215H18V228H-18Z" fill="#81717a" opacity="0.34"/>
+      <path d="M-18 231H18V244H-18Z M-18 247H18V260H-18Z M-18 263H18V276H-18Z" fill="#81717a" opacity="0.28"/>
+      <path d="M-18 133H18 M-18 149H18 M-18 165H18 M-18 181H18 M-18 197H18 M-18 213H18 M-18 229H18 M-18 245H18 M-18 261H18 M-18 277H18" stroke="#332723" stroke-width="1" opacity="0.50"/>
+    </g>
+    <path d="M-30 282 Q0 293 30 282 L35 296 Q31 307 20 309 H-20 Q-31 306 -35 296Z" fill="url(#copper)" stroke="#332723" stroke-width="1.9"/>
+    <path d="M-27 287Q0 296 28 287 M-18 298h36" fill="none" stroke="#f0c27c" stroke-width="0.9" opacity="0.72"/>
+    <path d="M0 308v14 M-5 310q-5 6-2 14 M5 310q5 6 2 14" fill="none" stroke="#332723" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M-4 311q4 4 8 0" fill="none" stroke="#82958a" stroke-width="1.4"/>
+  </g>
+
+  <!-- A hanging paper lantern carries the ten energy marks. -->
+  <g id="energy-lantern">
+    <!-- Distant frame and local lantern warmth remain faint at game scale. -->
+    <path d="M1470 18 H1583 Q1593 18 1593 29 V190" fill="none" stroke="#332723" stroke-width="3" opacity="0.20"/>
+    <path d="M1477 23 H1578 Q1586 23 1586 31 V182" fill="none" stroke="#e8ddc7" stroke-width="1.3" opacity="0.27"/>
+    <path d="M1493 205 Q1528 174 1567 205 Q1591 224 1580 262 Q1570 286 1550 300" fill="none" stroke="#e5aa61" stroke-width="8" opacity="0.055"/>
+    <path d="M1499 209 Q1528 187 1560 209 Q1578 225 1572 252" fill="none" stroke="#e5aa61" stroke-width="2" opacity="0.10"/>
+    <path d="M1528 0v219" stroke="#332723" stroke-width="2.5" opacity="0.54"/>
+    <path d="M1532 0v217" stroke="#e5aa61" stroke-width="1" opacity="0.44"/>
+    <path d="M1486 43h83l12 8h-107Z" fill="#332723" opacity="0.34"/>
+    <path d="M1489 39h77l10 6h-97Z" fill="#b28a61" stroke="#332723" stroke-width="1.5" opacity="0.72"/>
+    <path d="M1497 38v8 M1510 38v8 M1548 38v8 M1560 38v8" stroke="#332723" stroke-width="1" opacity="0.52"/>
+    <path d="M1500 45l-5 7 M1559 45l6 7" stroke="#81717a" stroke-width="1.1" opacity="0.58"/>
+    <path d="M1519 210q9-13 18 0l-8 14Z" fill="url(#copper)" stroke="#332723" stroke-width="1.8"/>
+    <circle cx="1528" cy="208" r="4" fill="#c85e46" stroke="#332723" stroke-width="1.2"/>
+    <path d="M1524 221v20 M1532 221v20" stroke="#332723" stroke-width="1.5"/>
+    <path d="M1518 239 Q1527 246 1537 239 L1541 248 Q1539 254 1531 256 L1523 254Z" fill="url(#copper)" stroke="#332723" stroke-width="1.8"/>
+    <path d="M1522 248h14" stroke="#f0c27c" stroke-width="1" opacity="0.8"/>
+
+    <!-- Asymmetric eaves, shaped paper shade, and a quiet wick crest. -->
+    <path d="M1485 281 Q1490 269 1502 266 Q1527 258 1552 266 Q1567 270 1572 282 L1565 295 Q1528 301 1491 294Z" fill="url(#copper)" stroke="#332723" stroke-width="2.7" stroke-linejoin="round"/>
+    <path d="M1490 281 Q1528 286 1567 280 M1494 290 Q1528 296 1563 289" fill="none" stroke="#f0c27c" stroke-width="1.3" opacity="0.78"/>
+    <path d="M1510 268 Q1527 254 1544 267" fill="none" stroke="#332723" stroke-width="2"/>
+    <path d="M1518 271q10-9 20 0" fill="none" stroke="#e8ddc7" stroke-width="1.3" opacity="0.72"/>
+    <path d="M1528 255v-10" stroke="#332723" stroke-width="1.8"/>
+    <path d="M1528 245q-7-7 0-14 7 7 0 14Z" fill="#e5aa61" stroke="#332723" stroke-width="1.4"/>
+    <path d="M1528 239v-5" stroke="#c85e46" stroke-width="1.4"/>
+
+    <!-- Paper chamber silhouette, layered ribs, and ten softly divided energy cells. -->
+    <path d="M1493 299 Q1506 292 1520 295 Q1530 298 1538 294 Q1553 293 1568 301 L1574 320 L1569 641 Q1557 660 1530 662 Q1504 659 1487 642 L1483 321Z" fill="#332723" opacity="0.25" transform="translate(1 4)"/>
+    <path d="M1493 296 Q1506 289 1520 292 Q1530 295 1538 291 Q1553 290 1568 298 L1574 317 L1569 638 Q1557 657 1530 659 Q1504 656 1487 639 L1483 318Z" fill="url(#lantern-paper)" stroke="#332723" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M1493 302 Q1505 297 1518 299 Q1530 301 1539 298 Q1554 297 1564 304 L1569 318 L1564 633 Q1553 649 1530 651 Q1507 649 1492 634 L1488 319Z" fill="url(#paper-fibres)" opacity="0.70"/>
+    <path d="M1494 306 Q1506 301 1518 303 M1541 302 Q1551 300 1562 307" fill="none" stroke="#c85e46" stroke-width="1" opacity="0.36"/>
+    <path d="M1491 316 Q1528 326 1566 315 M1490 635 Q1528 648 1566 634" fill="none" stroke="#332723" stroke-width="2" opacity="0.72"/>
+    <path d="M1497 322 Q1503 451 1498 624 M1505 322 Q1510 457 1507 634 M1555 322 Q1550 461 1554 635 M1562 320 Q1558 448 1563 627" fill="none" stroke="#8f755b" stroke-width="1.4" opacity="0.60"/>
+    <path d="M1500 324 Q1527 316 1559 324 L1558 636 Q1528 647 1500 636Z" fill="#81717a" opacity="0.18" stroke="#332723" stroke-width="1.4"/>
+    <g clip-path="url(#lantern-chamber-clip)">
+      <path d="M1505 327 H1558 V349 H1505Z M1505 356 H1558 V378 H1505Z M1505 385 H1558 V407 H1505Z M1505 414 H1558 V436 H1505Z M1505 443 H1558 V465 H1505Z M1505 472 H1558 V494 H1505Z M1505 501 H1558 V523 H1505Z M1505 530 H1558 V552 H1505Z M1505 559 H1558 V581 H1505Z M1505 588 H1558 V610 H1505Z" fill="#81717a" opacity="0.28"/>
+      <path d="M1505 350 H1558 M1505 379 H1558 M1505 408 H1558 M1505 437 H1558 M1505 466 H1558 M1505 495 H1558 M1505 524 H1558 M1505 553 H1558 M1505 582 H1558 M1505 611 H1558" stroke="#332723" stroke-width="1.2" opacity="0.48"/>
+      <path d="M1500 335 Q1528 342 1562 334 M1500 615 Q1528 625 1562 614" fill="none" stroke="#e8ddc7" stroke-width="1.2" opacity="0.52"/>
+    </g>
+    <path d="M1500 327 Q1509 318 1524 316 M1542 316 Q1554 317 1562 327 M1500 639 Q1528 652 1563 639" fill="none" stroke="#332723" stroke-width="1.7" opacity="0.84"/>
+    <path d="M1490 300 Q1477 310 1485 328 Q1490 335 1496 337 M1569 302 Q1581 311 1573 329 Q1569 335 1563 337" fill="none" stroke="#332723" stroke-width="1.7" opacity="0.55"/>
+    <path d="M1482 340q-11 11-1 22t0 22 M1576 340q11 11 1 22t0 22" fill="none" stroke="#81717a" stroke-width="1.4" opacity="0.56"/>
+    <circle cx="1482" cy="384" r="2.5" fill="#e5aa61" stroke="#332723" stroke-width="0.8"/>
+    <circle cx="1576" cy="384" r="2.5" fill="#e5aa61" stroke="#332723" stroke-width="0.8"/>
+
+    <!-- Copper foot, small cinnabar knot, and a short paper tassel. -->
+    <path d="M1486 643 Q1506 651 1530 654 Q1554 651 1570 643 L1575 663 Q1571 676 1558 679 H1497 Q1484 674 1481 663Z" fill="url(#copper)" stroke="#332723" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M1490 650 Q1528 664 1566 650 M1490 662 Q1528 674 1566 662" fill="none" stroke="#f0c27c" stroke-width="1.2" opacity="0.70"/>
+    <path d="M1516 658q12-12 24 0-12 13-24 0Z" fill="#82958a" stroke="#332723" stroke-width="1.3"/>
+    <circle cx="1528" cy="658" r="2.5" fill="#c85e46"/>
+    <path d="M1528 677v18 M1522 679q-7 9-3 20 M1534 679q7 9 3 20" fill="none" stroke="#332723" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M1524 680q4 5 8 0" fill="none" stroke="#c85e46" stroke-width="1.6"/>
+    <path d="M1528 697v12 M1524 707l4 7 4-7" fill="#e8ddc7" stroke="#332723" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M1514 718h28" stroke="#81717a" stroke-width="1" opacity="0.4"/>
+  </g>
+</svg>

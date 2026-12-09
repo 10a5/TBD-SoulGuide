@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"pride"
+display_name = "Pride"
+model_root_name = &"pride"
+model_path = "res://assets/models/enemies/pride.glb"
+attack_style = 2
+ability = 6
+max_health = 115.0
+damage = 8.0
+move_speed_mps = 1.65
+attack_range_m = 1.75
+preferred_range_m = 1.55
+attack_radius_m = 0.65
+windup_s = 0.35
+active_s = 0.18
+recovery_s = 0.75
+ability_strength = 0.0
+ability_duration_s = 0.0
+guard_duration_s = 0.7

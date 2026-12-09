@@ -1,0 +1,139 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/env_timber.tres" id="1_env_timber"]
+[ext_resource type="Material" path="res://materials/env_cloth.tres" id="2_env_cloth"]
+[ext_resource type="Material" path="res://materials/char_ink.tres" id="3_char_ink"]
+[ext_resource type="Material" path="res://materials/env_lantern.tres" id="4_env_lantern"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(1.1, 0.34, 2.6)
+subdivide_depth = 4
+
+[sub_resource type="PrismMesh" id="PrismMesh_2"]
+size = Vector3(1.1, 0.5, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(1, 0.3, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(0.9, 0.03, 2.2)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5"]
+top_radius = 0.48
+bottom_radius = 0.48
+height = 1.1
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6"]
+top_radius = 0.02
+bottom_radius = 0.025
+height = 1.4
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7"]
+top_radius = 0.008
+bottom_radius = 0.008
+height = 0.16
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8"]
+top_radius = 0.0585
+bottom_radius = 0.091
+height = 0.04
+radial_segments = 12
+rings = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_9"]
+radius = 0.13
+height = 0.3
+radial_segments = 16
+rings = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_10"]
+top_radius = 0.091
+bottom_radius = 0.0585
+height = 0.04
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_11"]
+top_radius = 0.012
+bottom_radius = 0.025
+height = 0.13
+radial_segments = 6
+rings = 1
+
+[node name="FerryBoat" type="Node3D"]
+
+[node name="Hull" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.15, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("1_env_timber")
+
+[node name="Bow" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.15, -1.55)
+rotation_degrees = Vector3(-90, 0, 0)
+mesh = SubResource("PrismMesh_2")
+material_override = ExtResource("1_env_timber")
+
+[node name="Stern" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.2, 1.35)
+rotation_degrees = Vector3(12, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("1_env_timber")
+
+[node name="Deck" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.33, 0.1)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("2_env_cloth")
+
+[node name="Canopy" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.6, 0.2)
+rotation_degrees = Vector3(90, 0, 0)
+scale = Vector3(1, 1, 0.55)
+mesh = SubResource("CylinderMesh_5")
+material_override = ExtResource("2_env_cloth")
+
+[node name="Pole" type="MeshInstance3D" parent="."]
+position = Vector3(0.3, 1, 1.25)
+mesh = SubResource("CylinderMesh_6")
+material_override = ExtResource("1_env_timber")
+
+[node name="Lantern" type="Node3D" parent="."]
+position = Vector3(0.3, 1.66, 1.12)
+
+[node name="Cord" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.08, 0)
+mesh = SubResource("CylinderMesh_7")
+material_override = ExtResource("3_char_ink")
+
+[node name="CapTop" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.17, 0)
+mesh = SubResource("CylinderMesh_8")
+material_override = ExtResource("1_env_timber")
+
+[node name="Paper" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.32, 0)
+mesh = SubResource("SphereMesh_9")
+material_override = ExtResource("4_env_lantern")
+cast_shadow = 0
+
+[node name="CapBottom" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.47, 0)
+mesh = SubResource("CylinderMesh_10")
+material_override = ExtResource("1_env_timber")
+
+[node name="Tassel" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.55, 0)
+mesh = SubResource("CylinderMesh_11")
+material_override = ExtResource("3_char_ink")
+
+[node name="Light" type="OmniLight3D" parent="Lantern"]
+position = Vector3(0, -0.32, 0)
+light_color = Color(0.898, 0.667, 0.38, 1)
+light_energy = 0.7
+omni_range = 3
+omni_attenuation = 1.3

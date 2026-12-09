@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1_controller"]
+[ext_resource type="PackedScene" path="res://scenes/characters/soul_guide_rigged.tscn" id="2_model"]
+[ext_resource type="Shader" path="res://shaders/contact_shadow.gdshader" id="3_shadow"]
+
+[sub_resource type="CapsuleShape3D" id="Shape_body"]
+radius = 0.3
+height = 1.2
+
+[sub_resource type="ShaderMaterial" id="Material_shadow"]
+render_priority = 0
+shader = ExtResource("3_shadow")
+
+[sub_resource type="QuadMesh" id="Mesh_shadow"]
+size = Vector2(0.9, 0.9)
+orientation = 1
+
+[node name="Player" type="CharacterBody3D"]
+floor_snap_length = 0.2
+script = ExtResource("1_controller")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.6, 0)
+shape = SubResource("Shape_body")
+
+[node name="SoulGuideModel" parent="." instance=ExtResource("2_model")]
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="ContactShadow" type="MeshInstance3D" parent="."]
+top_level = true
+cast_shadow = 0
+mesh = SubResource("Mesh_shadow")
+material_override = SubResource("Material_shadow")

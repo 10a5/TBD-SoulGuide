@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Environment" path="res://environments/paper_theatre_environment.tres" id="1_env"]
+[ext_resource type="Material" path="res://materials/env_stone_floor.tres" id="2_floor"]
+[ext_resource type="PackedScene" path="res://scenes/characters/soul_guide_rigged.tscn" id="3_model"]
+[ext_resource type="Script" path="res://scripts/debug/action_pose_sheet.gd" id="4_sheet"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(24, 1, 16)
+
+[node name="ActionPoseSheet" type="Node3D"]
+script = ExtResource("4_sheet")
+model_scene = ExtResource("3_model")
+clips = Array[StringName]([&"idle", &"walk", &"jump_rise", &"jump_fall", &"land", &"roll", &"blink", &"thread_flick", &"pole_strike", &"pole_sweep", &"cast_bolt", &"cast_ward", &"lantern_whirl", &"pot_slam", &"pole_lunge", &"jet_jump", &"aerial_arc", &"dive_hop", &"dive_fall", &"dive_land"])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_env")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-54, -59, 0)
+light_color = Color(0.94, 0.87, 0.75, 1)
+light_energy = 1.1
+shadow_enabled = true
+shadow_bias = 0.03
+shadow_blur = 1.5
+directional_shadow_max_distance = 45
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.5, 0)
+mesh = SubResource("BoxMesh_floor")
+material_override = ExtResource("2_floor")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 15.32, 12.86)
+rotation_degrees = Vector3(-50, 0, 0)
+projection = 1
+current = true
+size = 6.0
+near = 0.5
+far = 60

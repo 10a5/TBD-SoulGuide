@@ -1,0 +1,84 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/env_stone.tres" id="1_env_stone"]
+[ext_resource type="Material" path="res://materials/env_plaster.tres" id="2_env_plaster"]
+[ext_resource type="Material" path="res://materials/env_timber.tres" id="3_env_timber"]
+[ext_resource type="Material" path="res://materials/env_roof.tres" id="4_env_roof"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(4, 0.34, 0.62)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(4, 1.34, 0.42)
+subdivide_width = 6
+subdivide_height = 2
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(0.16, 1.34, 0.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(4, 0.12, 0.46)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5"]
+size = Vector3(4.3, 0.1, 0.88)
+
+[sub_resource type="PrismMesh" id="PrismMesh_6"]
+size = Vector3(0.78, 0.22, 4.1)
+subdivide_depth = 4
+
+[sub_resource type="BoxMesh" id="BoxMesh_7"]
+size = Vector3(3.772, 0.1, 0.16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8"]
+size = Vector3(4, 2, 0.6)
+
+[node name="WallSegment" type="Node3D"]
+
+[node name="Footing" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.17, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("1_env_stone")
+
+[node name="Plaster" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("2_env_plaster")
+
+[node name="Pillar0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.95, 1, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("3_env_timber")
+
+[node name="Pillar1" type="MeshInstance3D" parent="."]
+position = Vector3(1.95, 1, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("3_env_timber")
+
+[node name="Beam" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.6, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("3_env_timber")
+
+[node name="Cap" type="Node3D" parent="."]
+
+[node name="Eave" type="MeshInstance3D" parent="Cap"]
+position = Vector3(0, 1.72, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_timber")
+
+[node name="Roof" type="MeshInstance3D" parent="Cap"]
+position = Vector3(0, 1.88, 0)
+rotation_degrees = Vector3(0, 90, 0)
+mesh = SubResource("PrismMesh_6")
+material_override = ExtResource("4_env_roof")
+
+[node name="Ridge" type="MeshInstance3D" parent="Cap"]
+position = Vector3(0, 1.99, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = ExtResource("4_env_roof")
+
+[node name="Collider" type="StaticBody3D" parent="."]
+position = Vector3(0, 1, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Collider"]
+shape = SubResource("BoxShape3D_8")

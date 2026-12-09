@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/soul_guide_visual.gd" id="1_visual"]
+[ext_resource type="PackedScene" uid="uid://clbeu0ennw3l7" path="res://assets/models/soul_guide/soul_guide.glb" id="2_rig"]
+[ext_resource type="Script" path="res://scripts/characters/soul_guide_secondary_motion.gd" id="3_secondary"]
+
+[node name="SoulGuideModel" type="Node3D"]
+script = ExtResource("1_visual")
+
+[node name="Rig" parent="." instance=ExtResource("2_rig")]
+
+[node name="SecondaryMotion" type="SkeletonModifier3D" parent="Rig/Armature/Skeleton3D"]
+script = ExtResource("3_secondary")
+
+[node name="LanternAttach" type="BoneAttachment3D" parent="Rig/Armature/Skeleton3D"]
+bone_name = "lantern"
+
+[node name="LanternLight" type="OmniLight3D" parent="Rig/Armature/Skeleton3D/LanternAttach"]
+position = Vector3(0, 0.24, 0)
+light_color = Color(0.898, 0.667, 0.38, 1)
+light_energy = 0.8
+omni_range = 2.6
+omni_attenuation = 1.4
+
+[node name="AnimationTree" type="AnimationTree" parent="Rig"]
+anim_player = NodePath("../AnimationPlayer")

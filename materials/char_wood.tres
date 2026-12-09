@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://shaders/paper_toon.gdshader" id="1_shader"]
+[ext_resource type="Material" path="res://materials/outline/outline_character_flat.tres" id="2_outline"]
+
+[resource]
+next_pass = ExtResource("2_outline")
+shader = ExtResource("1_shader")
+shader_parameter/base_color = Color(0.3529, 0.2510, 0.2039, 1.0)
+shader_parameter/rim_strength = 0.0
+shader_parameter/wobble_amount = 0.0
+shader_parameter/wobble_frequency = 1.0
+shader_parameter/grain_strength = 0.03

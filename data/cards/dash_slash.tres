@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"dash_slash"
+display_name = "Dash Punch"
+category = &"hybrid"
+energy_cost = 5
+damage = 45
+distance_m = 3.84
+duration_s = 0.24
+horizontal_speed_mps = 16.0
+description = "Locked-direction dash with path and endpoint hits."

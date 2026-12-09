@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"greed"
+display_name = "Greed"
+model_root_name = &"greed"
+model_path = "res://assets/models/enemies/greed.glb"
+attack_style = 0
+ability = 4
+max_health = 95.0
+damage = 8.0
+move_speed_mps = 2.8
+attack_range_m = 1.45
+preferred_range_m = 1.35
+attack_radius_m = 0.65
+windup_s = 0.48
+active_s = 0.14
+recovery_s = 0.7
+ability_strength = 1.0
+ability_duration_s = 0.0
+guard_duration_s = 0.0

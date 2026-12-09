@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"numbness"
+display_name = "Numbness"
+model_root_name = &"numbness"
+model_path = "res://assets/models/enemies/numbness.glb"
+attack_style = 1
+ability = 9
+max_health = 90.0
+damage = 8.0
+move_speed_mps = 1.65
+attack_range_m = 7.0
+preferred_range_m = 4.8
+attack_radius_m = 0.65
+windup_s = 1.0
+active_s = 0.25
+recovery_s = 0.9
+ability_strength = 0.7
+ability_duration_s = 3.0
+guard_duration_s = 0.0

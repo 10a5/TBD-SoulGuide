@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"desire"
+display_name = "Desire"
+model_root_name = &"desire"
+model_path = "res://assets/models/enemies/desire.glb"
+attack_style = 0
+ability = 8
+max_health = 100.0
+damage = 8.0
+move_speed_mps = 2.8
+attack_range_m = 3.0
+preferred_range_m = 2.2
+attack_radius_m = 0.65
+followup_radius_m = 1.25
+windup_s = 0.65
+active_s = 0.15
+recovery_s = 0.75
+ability_strength = 8.0
+ability_duration_s = 0.32
+guard_duration_s = 0.0

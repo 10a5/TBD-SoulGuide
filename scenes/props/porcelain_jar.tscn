@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/env_porcelain.tres" id="1_env_porcelain"]
+[ext_resource type="Material" path="res://materials/env_celadon.tres" id="2_env_celadon"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_1"]
+radius = 0.26
+height = 0.56
+radial_segments = 16
+rings = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2"]
+top_radius = 0.13
+bottom_radius = 0.11
+height = 0.1
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3"]
+top_radius = 0.1
+bottom_radius = 0.1
+height = 0.01
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4"]
+top_radius = 0.215
+bottom_radius = 0.235
+height = 0.05
+radial_segments = 16
+rings = 1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5"]
+radius = 0.26
+height = 0.7
+
+[node name="PorcelainJar" type="Node3D"]
+
+[node name="Belly" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.3, 0)
+mesh = SubResource("SphereMesh_1")
+material_override = ExtResource("1_env_porcelain")
+
+[node name="Neck" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.6, 0)
+mesh = SubResource("CylinderMesh_2")
+material_override = ExtResource("1_env_porcelain")
+
+[node name="Glaze" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.655, 0)
+mesh = SubResource("CylinderMesh_3")
+material_override = ExtResource("2_env_celadon")
+
+[node name="Band" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.44, 0)
+mesh = SubResource("CylinderMesh_4")
+material_override = ExtResource("2_env_celadon")
+
+[node name="Collider" type="StaticBody3D" parent="."]
+position = Vector3(0, 0.35, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Collider"]
+shape = SubResource("CylinderShape3D_5")

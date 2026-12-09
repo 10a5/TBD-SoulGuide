@@ -1,0 +1,125 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/env_timber.tres" id="1_env_timber"]
+[ext_resource type="Material" path="res://materials/env_stone_flat.tres" id="2_env_stone_flat"]
+[ext_resource type="Material" path="res://materials/env_cloth.tres" id="3_env_cloth"]
+[ext_resource type="Material" path="res://materials/env_porcelain.tres" id="4_env_porcelain"]
+[ext_resource type="Material" path="res://materials/env_celadon.tres" id="5_env_celadon"]
+[ext_resource type="Material" path="res://materials/env_copper.tres" id="6_env_copper"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(1.8, 0.9, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(1.9, 0.05, 0.78)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(0.08, 2.5, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(2.1, 0.04, 1.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5"]
+size = Vector3(0.12, 0.38, 0.02)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_6"]
+top_radius = 0.14
+bottom_radius = 0.08
+height = 0.09
+radial_segments = 14
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7"]
+top_radius = 0.12
+bottom_radius = 0.12
+height = 0.01
+radial_segments = 14
+rings = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_8"]
+radius = 0.13
+height = 0.22
+radial_segments = 12
+rings = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_9"]
+size = Vector3(1.9, 1.2, 0.8)
+
+[node name="TalismanStall" type="Node3D"]
+
+[node name="Counter" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.45, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("1_env_timber")
+
+[node name="CounterTop" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.92, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("2_env_stone_flat")
+
+[node name="Post0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.85, 1.25, -0.3)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("1_env_timber")
+
+[node name="Post1" type="MeshInstance3D" parent="."]
+position = Vector3(0.85, 1.25, -0.3)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("1_env_timber")
+
+[node name="Awning" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.35, 0.05)
+rotation_degrees = Vector3(-18, 0, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Slip0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.6, 1.95, -0.25)
+rotation_degrees = Vector3(0, 0, -2)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Slip1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.3, 1.95, -0.25)
+rotation_degrees = Vector3(0, 0, 2)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Slip2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.95, -0.25)
+rotation_degrees = Vector3(0, 0, -2)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Slip3" type="MeshInstance3D" parent="."]
+position = Vector3(0.3, 1.95, -0.25)
+rotation_degrees = Vector3(0, 0, 2)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Slip4" type="MeshInstance3D" parent="."]
+position = Vector3(0.6, 1.95, -0.25)
+rotation_degrees = Vector3(0, 0, -2)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("3_env_cloth")
+
+[node name="Bowl" type="MeshInstance3D" parent="."]
+position = Vector3(0.5, 0.99, 0.05)
+mesh = SubResource("CylinderMesh_6")
+material_override = ExtResource("4_env_porcelain")
+
+[node name="BowlGlaze" type="MeshInstance3D" parent="."]
+position = Vector3(0.5, 1.03, 0.05)
+mesh = SubResource("CylinderMesh_7")
+material_override = ExtResource("5_env_celadon")
+
+[node name="Pot" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5, 1.05, 0)
+mesh = SubResource("SphereMesh_8")
+material_override = ExtResource("6_env_copper")
+
+[node name="Collider" type="StaticBody3D" parent="."]
+position = Vector3(0, 0.6, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Collider"]
+shape = SubResource("BoxShape3D_9")

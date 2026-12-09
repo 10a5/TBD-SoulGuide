@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"jet_jump"
+display_name = "Jet Jump"
+category = &"movement"
+energy_cost = 2
+duration_s = 0.16
+horizontal_speed_mps = 9.4
+vertical_speed_mps = 10.6
+description = "Boosts the character upward with a brief forward movement."

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"dive_slash"
+display_name = "Dive Slash"
+category = &"hybrid"
+energy_cost = 5
+damage = 60
+radius_m = 2.6
+horizontal_speed_mps = 9.0
+vertical_speed_mps = 22.0
+startup_duration_s = 0.16
+startup_vertical_speed_mps = 6.0
+description = "Dives forward and deals area damage on landing."

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"shot"
+display_name = "Single Shot"
+category = &"attack"
+energy_cost = 2
+damage = 18
+range_m = 10.0
+description = "Straight-line shot; walls block it."

@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/mist_card.gdshader" id="1_shader"]
+
+[resource]
+render_priority = 1
+shader = ExtResource("1_shader")
+shader_parameter/mist_color = Color(0.5059, 0.4431, 0.4784, 1.0)
+shader_parameter/max_alpha = 0.32

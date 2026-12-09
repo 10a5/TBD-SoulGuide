@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"slash"
+display_name = "Punch"
+category = &"attack"
+energy_cost = 2
+damage = 25
+duration_s = 0.14
+description = "Strong forward punch."

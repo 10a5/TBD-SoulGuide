@@ -1,0 +1,116 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://materials/env_stone.tres" id="1_env_stone"]
+[ext_resource type="Material" path="res://materials/env_timber.tres" id="2_env_timber"]
+[ext_resource type="Material" path="res://materials/char_ink.tres" id="3_char_ink"]
+[ext_resource type="Material" path="res://materials/env_lantern.tres" id="4_env_lantern"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1"]
+top_radius = 0.16
+bottom_radius = 0.2
+height = 0.2
+radial_segments = 10
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(0.1, 1.9, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(0.55, 0.06, 0.07)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4"]
+top_radius = 0.008
+bottom_radius = 0.008
+height = 0.16
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5"]
+top_radius = 0.0765
+bottom_radius = 0.119
+height = 0.04
+radial_segments = 12
+rings = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_6"]
+radius = 0.17
+height = 0.4
+radial_segments = 16
+rings = 8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7"]
+top_radius = 0.119
+bottom_radius = 0.0765
+height = 0.04
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8"]
+top_radius = 0.012
+bottom_radius = 0.025
+height = 0.13
+radial_segments = 6
+rings = 1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_9"]
+radius = 0.18
+height = 2
+
+[node name="PaperLanternPost" type="Node3D"]
+
+[node name="Base" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.1, 0)
+mesh = SubResource("CylinderMesh_1")
+material_override = ExtResource("1_env_stone")
+
+[node name="Post" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.05, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("2_env_timber")
+
+[node name="Arm" type="MeshInstance3D" parent="."]
+position = Vector3(0.2, 1.95, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("2_env_timber")
+
+[node name="Lantern" type="Node3D" parent="."]
+position = Vector3(0.42, 1.93, 0)
+
+[node name="Cord" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.08, 0)
+mesh = SubResource("CylinderMesh_4")
+material_override = ExtResource("3_char_ink")
+
+[node name="CapTop" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.17, 0)
+mesh = SubResource("CylinderMesh_5")
+material_override = ExtResource("2_env_timber")
+
+[node name="Paper" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.37, 0)
+mesh = SubResource("SphereMesh_6")
+material_override = ExtResource("4_env_lantern")
+cast_shadow = 0
+
+[node name="CapBottom" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.57, 0)
+mesh = SubResource("CylinderMesh_7")
+material_override = ExtResource("2_env_timber")
+
+[node name="Tassel" type="MeshInstance3D" parent="Lantern"]
+position = Vector3(0, -0.65, 0)
+mesh = SubResource("CylinderMesh_8")
+material_override = ExtResource("3_char_ink")
+
+[node name="Light" type="OmniLight3D" parent="Lantern"]
+position = Vector3(0, -0.37, 0)
+light_color = Color(0.898, 0.667, 0.38, 1)
+light_energy = 0.7
+omni_range = 3.2
+omni_attenuation = 1.3
+
+[node name="Collider" type="StaticBody3D" parent="."]
+position = Vector3(0, 1, 0)
+
+[node name="Shape" type="CollisionShape3D" parent="Collider"]
+shape = SubResource("CylinderShape3D_9")

@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/ink_outline.gdshader" id="1_shader"]
+
+[resource]
+render_priority = -1
+shader = ExtResource("1_shader")
+shader_parameter/outline_color = Color(0.2000, 0.1529, 0.1373, 1.0)
+shader_parameter/outline_width_px = 1.6
+shader_parameter/wobble_amount = 0.03
+shader_parameter/wobble_frequency = 0.9

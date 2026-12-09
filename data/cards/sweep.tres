@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_card_data"]
+
+[resource]
+script = ExtResource("1_card_data")
+card_id = &"sweep"
+display_name = "Sweep"
+category = &"attack"
+energy_cost = 2
+damage = 22
+duration_s = 0.18
+description = "Low sweeping attack in front of the player."

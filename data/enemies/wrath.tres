@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_data.gd" id="1_enemy_data"]
+
+[resource]
+script = ExtResource("1_enemy_data")
+enemy_id = &"wrath"
+display_name = "Wrath"
+model_root_name = &"wrath"
+model_path = "res://assets/models/enemies/wrath.glb"
+attack_style = 0
+ability = 2
+max_health = 125.0
+damage = 8.0
+move_speed_mps = 2.8
+attack_range_m = 2.0
+preferred_range_m = 1.55
+attack_radius_m = 1.8
+windup_s = 0.9
+active_s = 0.2
+recovery_s = 0.85
+ability_strength = 3.2
+ability_duration_s = 0.0
+guard_duration_s = 0.0
